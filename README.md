@@ -8,7 +8,7 @@ From an SSH session or terminal on the Pi, as the normal desktop user:
 
 ```bash
 sudo apt-get update && sudo apt-get install -y git
-git clone https://github.com/cyberhuff/pi-signage-setup.git
+git clone https://github.com/NightScript370/pi-signage-setup.git
 cd pi-signage-setup
 bash setup-signage.sh
 ```
